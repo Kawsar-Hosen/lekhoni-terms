@@ -3,392 +3,787 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lekhoni Kahini - Privacy Policy</title>
-<meta name="description" content="Official Privacy Policy for Lekhoni Kahini (লেখনী কাহিনি) - Bengali story reading and writing application by Kawsar Hosen. Compliant with Google Play Developer Policies.">
+<title>Lekhoni Kahini - Official Privacy Policy</title>
+<meta name="description" content="Official Privacy Policy for Lekhoni Kahini (লেখনী কাহিনি) - Bengali literature and audiobook platform by Kawsar Hosen. Fully compliant with Google Play Developer Policies and data protection regulations.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root {
-  --primary: #7B1E2B;
+  --primary: #6B1D28;
   --primary-dark: #4A1220;
+  --primary-light: #8B2332;
   --gold: #C9972B;
-  --gold-light: #EAC97A;
-  --bg: #FAF7F2;
+  --gold-light: #F3DC9B;
+  --gold-border: rgba(201, 151, 43, 0.35);
+  --bg: #FBF9F5;
   --card-bg: #FFFFFF;
-  --text-main: #1F2937;
-  --text-muted: #4B5563;
-  --border: #E5E7EB;
+  --text-main: #1E293B;
+  --text-muted: #475569;
+  --border: #E2E8F0;
+  --accent-green: #1B5E39;
+  --accent-green-bg: #E8F5E9;
+  --callout-bg: #F8FAFC;
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 8px 24px rgba(74, 18, 32, 0.08);
 }
-* { margin:0; padding:0; box-sizing:border-box; }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
 body {
   font-family: 'Plus Jakarta Sans', 'Hind Siliguri', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   background: var(--bg);
   color: var(--text-main);
-  line-height: 1.75;
+  line-height: 1.8;
   -webkit-font-smoothing: antialiased;
 }
-.container {
-  max-width: 760px;
+
+/* Top Sticky Navigation */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
+
+.nav-container {
+  max-width: 860px;
   margin: 0 auto;
-  padding: 24px 18px 48px;
-}
-.lang-bar {
+  padding: 12px 20px;
   display: flex;
-  gap: 10px;
-  justify-content: center;
-  margin-bottom: 22px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
 }
-.lang-btn {
-  padding: 8px 22px;
-  border-radius: 10px;
-  border: 1.5px solid var(--gold);
-  cursor: pointer;
-  font-size: 13.5px;
-  font-weight: 700;
-  background: #fff;
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
   color: var(--primary);
+}
+
+.brand-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 19px;
+  box-shadow: 0 3px 8px rgba(107, 29, 40, 0.25);
+}
+
+.brand-name {
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--primary);
+  line-height: 1.2;
+}
+
+.brand-sub {
+  font-size: 11px;
+  font-weight: 600;
+  color: #64748B;
+  display: block;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  background: #F1F5F9;
+  padding: 3px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.lang-btn {
+  padding: 6px 14px;
+  border-radius: 7px;
+  border: none;
+  cursor: pointer;
+  font-size: 12.5px;
+  font-weight: 700;
+  background: transparent;
+  color: #64748B;
   transition: all 0.2s ease;
 }
+
 .lang-btn.active {
   background: var(--primary);
-  color: var(--gold-light);
-  border-color: var(--primary);
-  box-shadow: 0 4px 12px rgba(123, 30, 43, 0.2);
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(107, 29, 40, 0.22);
 }
+
+/* Main Container */
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 24px 20px 60px;
+}
+
+/* Hero Section */
 .hero {
-  padding: 32px 24px;
-  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
-  border-radius: 18px;
+  padding: 36px 30px;
+  background: linear-gradient(140deg, #5B1621 0%, #3B0B14 100%);
+  border-radius: 20px;
   color: #fff;
   margin-bottom: 24px;
-  border: 1px solid rgba(201, 151, 43, 0.35);
-  box-shadow: 0 8px 24px rgba(74, 18, 32, 0.15);
+  border: 1px solid var(--gold-border);
+  box-shadow: var(--shadow-md);
+  position: relative;
+  overflow: hidden;
 }
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 180px;
+  height: 180px;
+  background: radial-gradient(circle, rgba(201, 151, 43, 0.22) 0%, rgba(201, 151, 43, 0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.badge-play {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 4px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gold-light);
+}
+
+.badge-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(0, 0, 0, 0.25);
+  padding: 4px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #F1F5F9;
+}
+
 .hero h1 {
-  font-size: 24px;
+  font-size: 27px;
   font-weight: 800;
-  margin: 0 0 6px;
+  margin: 0 0 10px;
+  line-height: 1.3;
   letter-spacing: -0.02em;
 }
-.hero .upd {
-  color: var(--gold-light);
-  font-size: 13px;
-  font-weight: 600;
-  margin-bottom: 12px;
-  display: inline-block;
-  background: rgba(0,0,0,0.2);
-  padding: 4px 10px;
-  border-radius: 6px;
-}
+
 .hero p {
   font-size: 14.5px;
   color: rgba(255, 255, 255, 0.92);
-  line-height: 1.7;
+  line-height: 1.75;
+  margin: 0;
 }
-.section {
-  background: var(--card-bg);
-  border-radius: 14px;
-  padding: 22px 20px;
-  margin-bottom: 14px;
-  border: 1px solid var(--border);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+
+/* Quick Summary Box */
+.summary-box {
+  background: #FFFDF9;
+  border: 1.5px solid var(--gold-border);
+  border-radius: 16px;
+  padding: 20px 22px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-sm);
 }
-.section h2 {
-  font-size: 16.5px;
-  font-weight: 700;
-  margin: 0 0 10px;
+
+.summary-title {
+  font-size: 14.5px;
+  font-weight: 800;
   color: var(--primary);
   display: flex;
   align-items: center;
   gap: 8px;
+  margin-bottom: 12px;
 }
-.section p {
-  font-size: 14px;
-  color: var(--text-muted);
-  line-height: 1.75;
-}
-.section p + p {
-  margin-top: 10px;
-}
-.badge {
-  display: inline-block;
-  font-size: 11.5px;
-  font-weight: 700;
-  padding: 2px 8px;
-  border-radius: 6px;
-  background: rgba(123, 30, 43, 0.1);
-  color: var(--primary);
-  margin-right: 6px;
-}
-.links {
-  display: flex;
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 12px;
-  margin-top: 24px;
-  flex-wrap: wrap;
 }
-.links a {
-  font-size: 13.5px;
-  font-weight: 700;
-  color: var(--primary);
-  text-decoration: none;
-  border: 1.5px solid var(--gold);
-  border-radius: 10px;
-  padding: 10px 18px;
+
+.summary-item {
   background: #fff;
-  transition: all 0.2s ease;
-  display: inline-flex;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.summary-item b {
+  color: var(--text-main);
+  display: block;
+  font-size: 13.5px;
+  margin-bottom: 2px;
+}
+
+/* Section Card */
+.section {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 24px 24px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.section:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.section-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: rgba(107, 29, 40, 0.1);
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.section-title {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--primary);
+  margin: 0;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+.section-body {
+  font-size: 14.5px;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+.section-body p + p {
+  margin-top: 12px;
+}
+
+.callout {
+  background: var(--callout-bg);
+  border-left: 3.5px solid var(--primary);
+  border-radius: 0 10px 10px 0;
+  padding: 14px 16px;
+  margin: 14px 0;
+  font-size: 13.5px;
+  color: var(--text-main);
+  line-height: 1.7;
+}
+
+.callout.green {
+  border-left-color: var(--accent-green);
+  background: #F0FDF4;
+}
+
+.callout.gold {
+  border-left-color: var(--gold);
+  background: #FFFBEB;
+}
+
+.callout-title {
+  font-weight: 800;
+  margin-bottom: 4px;
+  color: var(--primary);
+  display: flex;
   align-items: center;
   gap: 6px;
 }
-.links a:hover {
-  background: var(--primary);
-  color: var(--gold-light);
-  border-color: var(--primary);
+
+.callout.green .callout-title {
+  color: var(--accent-green);
 }
+
+.callout.gold .callout-title {
+  color: #B45309;
+}
+
+ul.policy-list {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+ul.policy-list li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+ul.policy-list li::before {
+  content: "•";
+  position: absolute;
+  left: 4px;
+  color: var(--primary);
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 1;
+  top: 1px;
+}
+
+/* Action Links */
+.action-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin: 32px 0 24px;
+}
+
+.action-card {
+  padding: 16px 20px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  text-decoration: none;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.action-card:hover {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(107, 29, 40, 0.08);
+}
+
+.action-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(107, 29, 40, 0.08);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.action-card.delete .action-icon {
+  background: #FEF2F2;
+  color: #DC2626;
+}
+
+.action-info h4 {
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--primary);
+  margin: 0 0 2px;
+}
+
+.action-card.delete .action-info h4 {
+  color: #DC2626;
+}
+
+.action-info p {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Footer */
 .footer {
   text-align: center;
-  padding: 28px 0 12px;
-  color: #6B7280;
-  font-size: 12.5px;
+  padding: 32px 16px 16px;
   border-top: 1px solid var(--border);
-  margin-top: 28px;
+  color: #64748B;
+  font-size: 13px;
+  line-height: 1.8;
 }
+
 .footer a {
   color: var(--primary);
   text-decoration: none;
-  font-weight: 600;
+  font-weight: 700;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+code {
+  background: #F1F5F9;
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-size: 12.5px;
+  color: #0F172A;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@media (max-width: 640px) {
+  .hero { padding: 26px 20px; }
+  .hero h1 { font-size: 22px; }
+  .section { padding: 20px 18px; }
+  .section-title { font-size: 16px; }
+  .brand-name { font-size: 15px; }
 }
 </style>
 </head>
 <body>
-<div class="container">
-  <div class="lang-bar">
-    <button class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
-    <button class="lang-btn" id="btn-bn" onclick="setLang('bn')">বাংলা</button>
+
+<!-- Top Navigation Bar -->
+<header class="navbar">
+  <div class="nav-container">
+    <a href="/" class="brand">
+      <div class="brand-icon">📖</div>
+      <div>
+        <span class="brand-name">লেখনী কাহিনি</span>
+        <span class="brand-sub">Lekhoni Kahini · Legal &amp; Policy</span>
+      </div>
+    </a>
+    <div class="nav-actions">
+      <div class="lang-switch">
+        <button class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+        <button class="lang-btn" id="btn-bn" onclick="setLang('bn')">বাংলা</button>
+      </div>
+    </div>
   </div>
-  
+</header>
+
+<main class="container">
+
+  <!-- Hero Header -->
   <div class="hero">
+    <div class="hero-meta">
+      <span class="badge-play">✓ Google Play Compliant</span>
+      <span class="badge-date" id="u">Last updated: 15 November 2026</span>
+    </div>
     <h1 id="t">Privacy Policy</h1>
-    <div class="upd" id="u">Last updated: 6 November 2026</div>
     <p id="i"></p>
   </div>
 
+  <!-- Key Highlights Summary Box -->
+  <div class="summary-box">
+    <div class="summary-title" id="sum-title">
+      <span>🛡️</span> Key Privacy Highlights &amp; Disclosures
+    </div>
+    <div class="summary-grid" id="sum-grid"></div>
+  </div>
+
+  <!-- Dynamic Policy Sections -->
   <div id="body"></div>
 
-  <div class="links">
-    <a href="/delete.html" id="l-del">🗑️ Request Account Deletion</a>
-    <a href="/" id="l-home">📜 Terms &amp; Policies Home</a>
+  <!-- Action Links Grid -->
+  <div class="action-grid">
+    <a href="/delete.html" class="action-card delete">
+      <div class="action-icon">🗑️</div>
+      <div class="action-info">
+        <h4 id="act-del-title">Delete Account &amp; Data</h4>
+        <p id="act-del-desc">Permanent deletion request portal (no login needed)</p>
+      </div>
+    </a>
+    <a href="/" class="action-card">
+      <div class="action-icon">📜</div>
+      <div class="action-info">
+        <h4 id="act-terms-title">Terms of Service</h4>
+        <p id="act-terms-desc">Community guidelines &amp; writer terms</p>
+      </div>
+    </a>
   </div>
 
-  <div class="footer">
+  <!-- Footer -->
+  <footer class="footer">
     <p>© 2026 Lekhoni Kahini (লেখনী কাহিনি) · Developed by <a href="https://xyteee.com" target="_blank" rel="noopener">Kawsar Hosen</a></p>
-    <p style="margin-top:4px;">Google Play Policy Compliant · Direct Support: <a href="mailto:contact@xyteee.com">contact@xyteee.com</a></p>
-  </div>
-</div>
+    <p style="margin-top: 4px;">Google Play Policy &amp; GDPR Compliant · Direct Support: <a href="mailto:contact@xyteee.com">contact@xyteee.com</a> | <a href="mailto:lekhoni-kahini@xyteee.com">lekhoni-kahini@xyteee.com</a></p>
+    <p style="margin-top: 4px;">Official Portal: <a href="https://xyteee.com" target="_blank" rel="noopener">https://xyteee.com</a> · WhatsApp / Phone: +8801703169708</p>
+  </footer>
+
+</main>
 
 <script>
 const D = {
   en: {
     t: "Privacy Policy",
-    u: "Last updated: 6 November 2026",
-    i: "Lekhoni Kahini (লেখনী কাহিনি) is a Bengali stories reading and publishing mobile application created by Kawsar Hosen. This Privacy Policy details the types of information we collect, how it is securely processed, third-party technical services used, and your rights under applicable privacy laws and Google Play Developer Policies. By installing, browsing, or using the Lekhoni Kahini app or services, you acknowledge and agree to the practices described in this policy.",
-    del: "🗑️ Request Account Deletion",
-    home: "📜 Terms & Policies Home",
+    u: "Last updated: 15 November 2026",
+    i: "Lekhoni Kahini (লেখনী কাহিনি) is a Bengali stories, literature, and audiobook mobile application created and operated by Kawsar Hosen. We are fully committed to protecting your personal privacy, upholding transparency, and ensuring strict compliance with Google Play Developer Policies, GDPR, and global data privacy standards. This policy transparently explains the minimal data we collect, why we collect it, how third-party advertising and analytics function, and your rights over your data.",
+    sumTitle: "🛡️ Key Privacy Highlights & Disclosures",
+    sumGrid: [
+      {
+        t: "No Invasive Permissions",
+        d: "We never request or access contacts, GPS location, camera, SMS, microphone, or private media files."
+      },
+      {
+        t: "Google Advertising ID (AD_ID)",
+        d: "Used solely for non-intrusive Start.io & Google ads, fraud prevention, and frequency capping. Full opt-out via Android settings."
+      },
+      {
+        t: "Offline Storage Sandbox",
+        d: "Downloaded books and audiobooks are stored locally on your device only and are never uploaded to our servers."
+      },
+      {
+        t: "Complete Account Deletion",
+        d: "Writers and readers can permanently delete their accounts and data in-app or via our web deletion portal anytime."
+      }
+    ],
+    actDelTitle: "Delete Account & Data",
+    actDelDesc: "Permanent deletion request portal (no login required)",
+    actTermsTitle: "Terms of Service",
+    actTermsDesc: "Community guidelines, copyright & writer terms",
     s: [
       [
-        "1. Scope & Minimal Data Collection",
-        "We believe in user privacy and data minimization. Lekhoni Kahini collects only the minimal data strictly required to deliver reading, writing, and community features. We never access, scan, or request permissions for your personal device contacts, phone camera, GPS location, call history, SMS messages, or private files outside the isolated app sandbox."
+        "1. Scope, Data Minimization & Privacy First",
+        "We believe privacy is a fundamental human right. Lekhoni Kahini operates on strict data minimization principles. We collect only the information necessary to provide reading, audiobook listening, community interaction, and writer publication capabilities.<br><br>" +
+        "<b>What We Never Access:</b> Lekhoni Kahini does not request, scan, access, or share your device address book/contacts, precise GPS location, camera, SMS messages, phone call records, or personal photos and files outside the app's isolated local sandbox directory."
       ],
       [
         "2. Information You Directly Provide",
-        "• <b>Registered Accounts (Writers & Readers)</b>: When you create an account, we collect your username, display name, email address, password (securely hashed), and optional profile avatar/bio.<br>" +
-        "• <b>Guest Readers</b>: You may enjoy stories without creating an account. You can optionally set a local display name for posting book comments and reviews.<br>" +
-        "• <b>User-Generated Content</b>: Original stories, chapter texts, published PDF books, cover artwork, audio dedications, comments, replies, and community moderation reports submitted by you.<br>" +
-        "• <b>Customer Support Communications</b>: Messages, inquiries, or bug reports you send via email, WhatsApp support, or our web portals."
+        "• <b>Registered Accounts (Writers & Readers)</b>: When you sign up, we collect your username, display name, email address, password (securely hashed), and optional author bio/avatar.<br>" +
+        "• <b>Guest Readers</b>: You can read stories and listen to audiobooks without creating an account. You may optionally set a guest nickname for public comments and chapter feedback.<br>" +
+        "• <b>User-Generated Content (UGC)</b>: Original stories, novels, chapter bodies, cover images, audio episode files, comments, reviews, and community reports submitted by you.<br>" +
+        "• <b>Customer Support Communications</b>: Messages, error reports, or inquiries submitted via email, WhatsApp support, or our web portals."
       ],
       [
-        "3. Automatically Collected Data & Pseudonymous Identifiers",
-        "• <b>Device Identifier</b>: A randomly generated UUID string (device_key) is generated on first launch to safely store and synchronize your reading history, chapter progress, bookmarks, favorites, offline download status, and guest comments across sessions without requiring mandatory account login.<br>" +
-        "• <b>Reading Activity & Preferences</b>: Font sizing, theme choices (Day, Sepia, Night, Dark Mode), chapter reading positions, and book view counters.<br>" +
-        "• <b>Push Notification Token</b>: If you grant push notification permissions, a Firebase Cloud Messaging (FCM) token is saved solely to deliver alerts for new episodes, follower updates, and comment replies. You can disable notifications anytime in device settings."
+        "3. Automatically Collected Technical Data & Identifiers",
+        "• <b>Pseudonymous Device Identifier (device_key)</b>: A randomly generated UUID string is created on your device during first launch. This allows guest readers to maintain reading progress, favorites, bookmarks, and offline download states without mandatory account registration.<br>" +
+        "• <b>Reading & Audiobook Activity</b>: Chapter reading percentages, last read chapter, audiobook playback timestamps, font preferences, and theme choices (Light, Sepia, Night, Dark Mode).<br>" +
+        "• <b>Push Notification Token</b>: With your explicit permission (Android 13+ <code>POST_NOTIFICATIONS</code>), a Firebase Cloud Messaging (FCM) token is registered to deliver alerts when authors publish new chapters or reply to comments. You can disable notifications anytime in device settings."
       ],
       [
-        "4. Crash Diagnostics & Performance (Firebase Crashlytics)",
-        "To ensure high app stability, fix crashes, and troubleshoot runtime errors, Lekhoni Kahini integrates <b>Firebase Crashlytics</b> (provided by Google LLC). When an unexpected crash occurs, Crashlytics automatically collects anonymized crash stack traces, fatal/non-fatal exception logs, device hardware model, operating system version, and performance state. This diagnostic data contains no personally identifiable content or reading text and is utilized solely for technical quality maintenance and bug fixes."
+        "4. Advertising Policy, Start.io (StartApp) & Google Advertising ID (AD_ID)",
+        "<b>Transparent Advertising Model:</b><br>" +
+        "To keep reading, audiobooks, and author publishing 100% free for everyone while covering cloud server costs, Lekhoni Kahini displays advertisements powered by trusted mobile advertising networks, primarily <b>Start.io (StartApp)</b> and <b>Google Mobile Ads</b>.<br><br>" +
+        "<b>User Experience First — Zero Intrusive Ads:</b><br>" +
+        "• <b>App Open / Splash Ads</b>: Strictly disabled. The app opens instantly without delay or splash screen advertisements.<br>" +
+        "• <b>Rewarded Video Ads</b>: Exclusively user-initiated. When an author designates a chapter as premium, or when downloading a book for offline reading, users can voluntarily watch a short rewarded video ad to unlock access for a generous 2-hour reading window.<br>" +
+        "• <b>Interstitial Ads</b>: Strictly rate-limited with cooldown timers (e.g. at 5-minute intervals during active usage, or when creating a new book in Writer Studio).<br><br>" +
+        "<b>Google Advertising ID (AD_ID) & Permissions:</b><br>" +
+        "In accordance with Google Play Developer Policies, Lekhoni Kahini declares the <code>com.google.android.gms.permission.AD_ID</code> permission in its Android Manifest. The Advertising ID is used exclusively by our certified ad partners (Start.io and Google) for:<br>" +
+        "• Detecting and preventing ad fraud and bot traffic.<br>" +
+        "• Ad frequency capping (preventing repetitive ads).<br>" +
+        "• Serving contextual and personalized advertising based on user preferences.<br><br>" +
+        "<b>How to Opt-Out or Reset Your Advertising ID:</b><br>" +
+        "You have complete control over advertising personalization. You can reset or permanently delete your Advertising ID on any Android device by visiting:<br>" +
+        "<code>Settings &rarr; Google &rarr; Ads &rarr; Reset advertising ID</code> or <code>Delete advertising ID</code>.<br>" +
+        "You can review Start.io's official privacy practices at <a href='https://www.start.io/policy/privacy-policy/' target='_blank' rel='noopener' style='color:var(--primary);font-weight:700;'>Start.io Privacy Policy</a>."
       ],
       [
-        "5. How We Use Collected Information",
-        "We use your information strictly to:<br>" +
-        "• Deliver seamless reading, story publishing, chapter editing, and library synchronization.<br>" +
-        "• Deliver optional real-time push notifications for newly released chapters, comments, and writer notifications.<br>" +
-        "• Protect the platform from spam, abuse, duplicate submissions, and automated bots.<br>" +
-        "• Securely authenticate writers and readers and process account password resets.<br>" +
-        "• Respond to user support inquiries, content violation reports, and account deletion requests."
+        "5. Audiobooks, Foreground Service & Background Media Playback",
+        "Lekhoni Kahini offers full Bengali audiobook playback and Text-to-Speech (TTS) reading features:<br>" +
+        "• <b>FOREGROUND_SERVICE & MEDIA_PLAYBACK Permissions</b>: Required to keep audiobooks playing smoothly when your phone screen is locked or while using other applications, displaying system lock-screen media notification controls.<br>" +
+        "• <b>Offline Audio Storage</b>: Downloaded audio files are stored securely in local device storage (<code>/lekhoni_downloads/audio/</code>) and can be deleted anytime in app settings or the downloads manager."
       ],
       [
-        "6. Advertising, Google AdMob & Third-Party Technical Services",
-        "<b>Advertising Policy & Google AdMob Integration:</b><br>" +
-        "To support cloud server operational costs and keep reading and writing 100% free for our community, Lekhoni Kahini displays advertisements served by <b>Google AdMob</b> (a mobile advertising platform by Google LLC). Google AdMob may serve interstitial (full-screen) and rewarded video advertisements within designated sections of the app.<br><br>" +
-        "<b>AdMob Data Processing & Advertising ID:</b><br>" +
-        "To deliver relevant advertisements, detect and prevent ad fraud, and report aggregate performance metrics, the Google Mobile Ads SDK may automatically collect and process certain non-sensitive diagnostic and device identifiers, including:<br>" +
-        "• <b>Google Advertising ID (GAID)</b>: A resettable pseudonymous advertising identifier provided by Android.<br>" +
-        "• <b>Device Information</b>: Operating system version, device model, carrier, coarse geographic location (derived from IP address for fraud prevention), and app performance metrics.<br>" +
-        "• <b>User Choices & Ad Personalization</b>: You have full control over personalized ads. You can opt out of personalized advertising or reset your Advertising ID at any time via your device: <i>Settings > Google > Ads > Delete/Reset Advertising ID</i>. For full details on how Google processes advertising data, please review Google's official privacy practices at <a href='https://policies.google.com/technologies/ads' target='_blank' rel='noopener' style='color:var(--primary);text-decoration:underline;'>Google Privacy & Terms (Advertising)</a>.<br><br>" +
-        "<b>No Data Selling:</b> We strictly do not sell, rent, trade, or monetize your personal information or reading activities with third-party data brokers or marketing agencies.<br><br>" +
-        "<b>Enterprise Cloud Infrastructure:</b><br>" +
-        "We use only industry-standard enterprise cloud infrastructure to host and operate the platform:<br>" +
-        "• <b>Google Mobile Ads (AdMob)</b>: Serving relevant interstitial and rewarded advertisements.<br>" +
-        "• <b>Google Firebase</b>: Firebase Core, Firebase Crashlytics (crash diagnostics), and Firebase Cloud Messaging (FCM push notifications).<br>" +
-        "• <b>Google Sign-In</b>: Optional OAuth authentication verifying Google identity tokens server-side.<br>" +
-        "• <b>Cloudflare</b>: High-performance API routing (Cloudflare Workers), Cloudflare D1 database, and encrypted media storage (Cloudflare R2 for book covers and avatars).<br>" +
-        "• <b>Turso Database</b>: Encrypted libSQL database infrastructure for reliable, highly available data storage."
+        "6. Offline Downloads & Local Sandbox Storage",
+        "Lekhoni Kahini allows users to download individual chapters or complete books and audiobooks for offline reading without an internet connection:<br>" +
+        "• All downloaded content is stored strictly within your device's isolated application storage sandbox.<br>" +
+        "• Downloaded files are never transmitted or shared with external parties.<br>" +
+        "• You can remove individual downloads or clear all offline storage anytime via <i>Library &rarr; Downloads &rarr; Delete</i> or <i>Settings &rarr; Clear Storage</i>."
       ],
       [
-        "7. Password Security & Authentication",
-        "User passwords are never stored in plain text. Passwords are cryptographically protected using <b>PBKDF2-HMAC-SHA256 (100,000 iterations)</b> with an independent unique salt per account on our secure backend. Email verification codes and password-reset OTPs expire automatically within 10 minutes and are strictly rate-limited. Login session tokens are stored securely on your device using hardware-backed keystore encryption (flutter_secure_storage)."
+        "7. Crash Diagnostics & Stability (Firebase Crashlytics)",
+        "To identify crashes, fix technical bugs, and guarantee smooth performance, Lekhoni Kahini integrates <b>Firebase Crashlytics</b> (Google LLC). When an unexpected crash occurs, Crashlytics records technical crash stack traces, device model, and OS version. This data contains no personal content, text, or reading history and is used strictly for engineering diagnostics."
       ],
       [
-        "8. Creative Intellectual Property & Content Ownership",
-        "Authors retain 100% full intellectual property copyright and ownership over their original stories, books, and poems published on Lekhoni Kahini. By publishing content, you grant Lekhoni Kahini a non-exclusive license to host, format, and display your work to readers within the app and website. Publishing plagiarized, abusive, hateful, defamatory, or unlawful content is strictly forbidden and subject to immediate removal upon moderation review."
+        "8. User-Generated Content (UGC) & Community Safety",
+        "Lekhoni Kahini provides a platform for writers to publish original Bengali literature. In strict compliance with Google Play UGC Policies:<br>" +
+        "• <b>Strict Prohibitions</b>: Plagiarism, hate speech, explicit adult/NSFW content, promotion of self-harm, harassment, and copyright infringement are strictly prohibited.<br>" +
+        "• <b>One-Tap In-App Reporting</b>: Readers can flag any story, chapter, comment, or author directly using the in-app reporting button.<br>" +
+        "• <b>24-Hour Moderation</b>: Reported content is reviewed by human moderators within 24 to 48 hours. Violating content is promptly removed and repeated offenders face permanent account suspension."
       ],
       [
-        "9. Offline Downloads & Local Sandbox Storage",
-        "Books and chapters downloaded for offline reading are saved exclusively within your device's isolated application sandbox and are never uploaded to our servers. Deleting an item from your downloads list or resetting the application immediately erases all locally cached files."
+        "9. Password Security & Cloud Infrastructure",
+        "• <b>Military-Grade Password Hashing</b>: User passwords are never saved in plain text. Passwords are salted and hashed using <b>PBKDF2-HMAC-SHA256 (100,000 rounds)</b>.<br>" +
+        "• <b>Enterprise Cloud</b>: API services and databases are hosted on <b>Cloudflare Workers</b>, <b>Cloudflare D1 SQL</b>, and <b>Cloudflare R2 Storage</b>, protected by automated DDoS protection and TLS 1.3 transit encryption."
       ],
       [
-        "10. Device Permissions Disclosed",
-        "• <b>INTERNET & ACCESS_NETWORK_STATE</b>: Required to fetch stories, sync library progress, download covers, and interact with the API.<br>" +
-        "• <b>POST_NOTIFICATIONS (Android 13+)</b>: Requested to deliver new chapter notifications, comment alerts, and community updates. This permission is completely optional.<br>" +
-        "• <b>VIBRATE</b>: Provides subtle haptic feedback during interactive gestures.<br>" +
-        "• <b>Text-to-Speech (TTS) & Audiobooks</b>: Lekhoni Kahini offers an interactive audio listening experience utilizing the device TTS engine and dedicated audio player.<br>• <b>FOREGROUND_SERVICE & MEDIA_PLAYBACK</b>: Required to keep audiobook and TTS playback running smoothly in the background when your screen is locked or while multitasking, with lock screen media playback controls."
+        "10. Account and Data Deletion (Google Play Policy Compliant)",
+        "You have the absolute right to delete your account and all associated personal data at any time:<br>" +
+        "• <b>In-App Account Deletion (Writers & Readers)</b>: Go to <i>Writer Studio &rarr; Settings &rarr; Delete Account</i>. After verifying a one-time OTP sent to your email, your account, published stories, chapters, profile avatar, and comments are permanently erased from our production database.<br>" +
+        "• <b>Web Deletion Form (No Login Required)</b>: Submit a deletion request anytime via our web form at <a href='/delete.html' style='color:var(--primary);font-weight:700;'>https://lekhoni-terms.pages.dev/delete.html</a>.<br>" +
+        "• <b>Direct Email Request</b>: Email us at <code>contact@xyteee.com</code> or <code>lekhoni-kahini@xyteee.com</code>. Deletion requests are processed and confirmed within 48 hours."
       ],
       [
-        "11. Account and Data Deletion (Google Play Policy Compliant)",
-        "Users have complete control over their accounts and personal data at all times:<br>" +
-        "• <b>In-App Account Deletion (Writers)</b>: Registered writers can permanently delete their account directly within the app by going to Writer Studio &rarr; Settings &rarr; Delete Account. Upon entering a one-time confirmation code sent to their registered email, their account, published stories, chapters, covers, follows, and notifications are permanently erased from our production databases.<br>" +
-        "• <b>In-App Reader Data Reset</b>: Readers can erase local reading history, bookmarks, and device identifiers anytime via Settings &rarr; Reset Reader Data.<br>" +
-        "• <b>Web Deletion Portal</b>: Anyone can request permanent account and data deletion without logging in at <a href='/delete.html' style='color:#7B1E2B;font-weight:700;'>https://lekhoni-terms.pages.dev/delete.html</a>.<br>" +
-        "• <b>Direct Email Request</b>: You may email us at <code>contact@xyteee.com</code> or <code>lekhoni-kahini@xyteee.com</code>. Deletion requests are confirmed and completed within 48 to 72 hours."
+        "11. Children's Privacy (Under 13 / COPPA)",
+        "Lekhoni Kahini is designed for general audiences aged 13 and older (15+ for publishing accounts). We do not knowingly solicit or collect personal identifiable information from children under 13. If you believe an underage child has provided personal information, please notify us immediately and we will promptly delete all associated data."
       ],
       [
-        "12. Children's Privacy (Under Age 13/15)",
-        "Lekhoni Kahini is intended for general audiences aged 13 and older (15+ for writer publishing accounts). We do not knowingly solicit or collect personal identifiable information from children under 13. If you believe a child under 13 has provided personal data to our platform, please contact us immediately, and we will promptly delete all associated records."
+        "12. Third-Party Technical Partners Summary",
+        "• <b>Start.io (StartApp)</b>: Mobile advertising network (<a href='https://www.start.io/policy/privacy-policy/' target='_blank' rel='noopener'>Privacy Policy</a>)<br>" +
+        "• <b>Google LLC (AdMob, Firebase, Google Sign-In)</b>: Advertising, crash reports, FCM push notifications, OAuth (<a href='https://policies.google.com/privacy' target='_blank' rel='noopener'>Privacy Policy</a>)<br>" +
+        "• <b>Cloudflare, Inc.</b>: API routing, D1 encrypted database, and R2 media hosting (<a href='https://www.cloudflare.com/privacypolicy/' target='_blank' rel='noopener'>Privacy Policy</a>)"
       ],
       [
-        "13. Security Measures & Encryption",
-        "All data transferred between the Lekhoni Kahini mobile application and our backend servers is encrypted in transit using industry-standard TLS 1.3/HTTPS encryption. Our database connections utilize encrypted libSQL endpoints with restricted authorization tokens and automated DDoS mitigation by Cloudflare."
+        "13. Changes to this Privacy Policy",
+        "We may update our Privacy Policy periodically to reflect app enhancements or Google Play policy updates. The 'Last Updated' date at the top of this page will reflect the revision date. Material updates will be highlighted via in-app notices."
       ],
       [
-        "14. Policy Updates",
-        "We may update this Privacy Policy periodically to reflect new features, infrastructure updates, or evolving legal and Google Play standards. Material updates will be highlighted within the app, and the 'Last updated' date at the top of this document will be revised accordingly."
-      ],
-      [
-        "15. Developer Contact Information",
-        "If you have questions, feedback, or data privacy requests, you can contact the developer directly:<br>" +
+        "14. Developer & Support Contact",
+        "For any privacy inquiries, data deletion requests, or copyright reports, please contact us directly:<br>" +
         "• <b>Developer</b>: Kawsar Hosen (Lekhoni Kahini)<br>" +
-        "• <b>Email</b>: <a href='mailto:contact@xyteee.com'>contact@xyteee.com</a> | <a href='mailto:lekhoni-kahini@xyteee.com'>lekhoni-kahini@xyteee.com</a><br>" +
-        "• <b>Official Website</b>: <a href='https://xyteee.com' target='_blank' rel='noopener'>https://xyteee.com</a><br>" +
-        "• <b>WhatsApp & Phone Support</b>: +8801703169708<br>" +
-        "• <b>Help & Policies Portal</b>: <a href='https://lekhoni-terms.pages.dev'>https://lekhoni-terms.pages.dev</a>"
+        "• <b>Official Email</b>: <a href='mailto:contact@xyteee.com'>contact@xyteee.com</a> | <a href='mailto:lekhoni-kahini@xyteee.com'>lekhoni-kahini@xyteee.com</a><br>" +
+        "• <b>Website</b>: <a href='https://xyteee.com' target='_blank' rel='noopener'>https://xyteee.com</a><br>" +
+        "• <b>Direct Phone & WhatsApp</b>: +8801703169708<br>" +
+        "• <b>Legal & Policy Portal</b>: <a href='https://lekhoni-terms.pages.dev'>https://lekhoni-terms.pages.dev</a>"
       ]
     ]
   },
   bn: {
-    t: "গোপনীয়তা নীতি",
-    u: "সর্বশেষ হালনাগাদ: ৬ নভেম্বর ২০২৬",
-    i: "লেখনী কাহিনি (Lekhoni Kahini) কাওসার হোসেন কর্তৃক তৈরি বাংলা গল্প ও সাহিত্য পড়া ও লেখার একটি জনপ্রিয় প্ল্যাটফর্ম। এই গোপনীয়তা নীতিতে বিস্তারিত ব্যাখ্যা করা হয়েছে আমরা কীভাবে আপনার তথ্য সুরক্ষিত রাখি, কী তথ্য সংগ্রহ করি এবং গুগল প্লে স্টোরের নীতি অনুযায়ী আপনার কী কী অধিকার রয়েছে। লেখনী কাহিনি অ্যাপ বা ওয়েবসাইট ব্যবহারের মাধ্যমে আপনি এই নীতির সকল শর্তাবলীতে সম্মত হচ্ছেন।",
-    del: "🗑️ অ্যাকাউন্ট মোছার আবেদন",
-    home: "📜 শর্তাবলী ও নীতি হোম",
+    t: "গোপনীয়তা নীতি (Privacy Policy)",
+    u: "সর্বশেষ আপডেট: ১৫ নভেম্বর ২০২৬",
+    i: "লেখনী কাহিনি (Lekhoni Kahini) বাংলা সাহিত্য, গল্প ও অডিওবুক পড়ার একটি আধুনিক মোবাইল প্ল্যাটফর্ম, যা কাওসার হোসেন কর্তৃক পরিচালিত। আমরা আপনার ব্যক্তিগত গোপনীয়তা রক্ষা এবং গুগল প্লে ডেভেলপার পলিসি ও আন্তর্জাতিক ডাটা সুরক্ষা আইনের প্রতি সম্পূর্ণ শ্রদ্ধাশীল। এই নীতিমালায় আমাদের তথ্য সংগ্রহের ধরণ, তথ্য ব্যবহারের নিয়ম, বিজ্ঞাপন নীতি ও আপনার অধিকার বিস্তারিত বর্ণনা করা হয়েছে।",
+    sumTitle: "🛡️ প্রধান গোপনীয়তা তথ্য ও মূল পয়েন্ট",
+    sumGrid: [
+      {
+        t: "অনাবশ্যক পারমিশন নিষিদ্ধ",
+        d: "আমরা কখনোই আপনার কন্টাক্ট, জিপিএস লোকেশন, ক্যামেরা, এসএমএস বা গ্যালারির ব্যক্তিগত ফাইল অ্যাক্সেস করি না।"
+      },
+      {
+        t: "গুগল অ্যাডভারটাইজিং আইডি (AD_ID)",
+        d: "বিজ্ঞাপনের নিরাপত্তা, জালিয়াতি প্রতিরোধ এবং ব্যবহারকারীর পছন্দ অনুযায়ী অ্যাড প্রদর্শনে ব্যবহৃত হয়। ফোন সেটিংসে অপ্ট-আউট সুবিধা।"
+      },
+      {
+        t: "অফলাইন লোকাল স্টোরেজ",
+        d: "ডাউনলোড করা বই ও অডিওবুক কেবল আপনার ডিভাইসের নিজস্ব স্টোরেজে সংরক্ষিত থাকে, সার্ভারে আপলোড হয় না।"
+      },
+      {
+        t: "সম্পূর্ণ ডেটা ডিলিট সুবিধা",
+        d: "লেখক ও পাঠকগণ অ্যাপের ভেতর থেকে অথবা ওয়েব ফর্মের মাধ্যমে যেকোনো সময় সম্পূর্ণ অ্যাকাউন্ট ও ডেটা স্থায়ীভাবে মুছে ফেলতে পারেন।"
+      }
+    ],
+    actDelTitle: "অ্যাকাউন্ট ও ডেটা মুছুন",
+    actDelDesc: "লগইন ছাড়াই স্থায়ীভাবে ডেটা ডিলিটের আবেদন ফর্ম",
+    actTermsTitle: "ব্যবহারের নিয়মাবলী (Terms)",
+    actTermsDesc: "কমিউনিটি নির্দেশিকা, কপিরাইট ও লেখক নীতিমালা",
     s: [
       [
-        "১. তথ্যের পরিধি ও স্বল্পতম ডেটা সংগ্রহ নীতি",
-        "আমরা ব্যবহারকারীর ব্যক্তিগত গোপনীয়তাকে সর্বোচ্চ অগ্রাধিকার দিই। লেখনী কাহিনি শুধুমাত্র অ্যাপটি সঠিকভাবে পরিচালনার জন্য প্রয়োজনীয় স্বল্পতম তথ্য সংগ্রহ করে। আমরা আপনার ফোনের কন্টাক্ট তালিকা, ক্যামেরা, জিপিএস লোকেশন, কল হিস্ট্রি, এসএমএস কিংবা অ্যাপের বাইরের কোনো ফাইলে কখনোই প্রবেশ করি না বা পারমিশন চাই না।"
+        "১. গোপনীয়তার মূলনীতি ও ন্যূনতম তথ্য সংগ্রহ",
+        "আমরা ব্যবহারকারীর ব্যক্তিগত তথ্যের সুরক্ষা এবং ন্যূনতম তথ্য সংগ্রহ (Data Minimization) নীতিতে বিশ্বাসী। লেখনী কাহিনি অ্যাপটি ব্যবহারের জন্য শুধুমাত্র সেই তথ্যটুকুই সংগ্রহ করা হয় যা গল্প পড়া, অডিও শোনা এবং লেখকদের গল্প প্রকাশের জন্য অপরিহার্য।<br><br>" +
+        "<b>আমরা কী কখনোই সংগ্রহ করি না:</b> লেখনী কাহিনি আপনার ফোনের কন্টাক্ট লিস্ট, জিপিএস লোকেশন, ক্যামেরা, এসএমএস, কল হিস্টোরি বা ডিভাইসের অন্য কোনো ব্যক্তিগত ফোল্ডার অ্যাক্সেস করে না।"
       ],
       [
-        "২. আপনি সরাসরি যেসকল তথ্য প্রদান করেন",
-        "• <b>নিবন্ধিত অ্যাকাউন্ট (লেখক ও পাঠক)</b>: অ্যাকাউন্ট তৈরির সময় ইউজারনেম, প্রদর্শন নাম (Display Name), ইমেইল ঠিকানা, এনক্রিপ্টেড পাসওয়ার্ড এবং ঐচ্ছিক প্রোফাইল ছবি/বায়ো সংরক্ষিত হয়।<br>" +
-        "• <b>অতিথি পাঠক (Guest Readers)</b>: অ্যাকাউন্ট না খুলেও যে কেউ গল্প পড়তে পারেন। মন্তব্যের জন্য পাঠক চাইলে একটি স্থানীয় প্রদর্শন নাম ব্যবহার করতে পারেন।<br>" +
-        "• <b>প্রকাশিত সাহিত্য ও কন্টেন্ট</b>: আপনার প্রকাশিত মৌলিক গল্প, পর্ব, পিডিএফ বই, কভার ছবি, উৎসর্গ বার্তা, মন্তব্য, রিপ্লাই এবং নিয়ম লঙ্ঘনের রিপোর্ট।<br>" +
-        "• <b>সাপোর্ট যোগাযোগ</b>: ইমেইল বা হোয়াটসঅ্যাপের মাধ্যমে সাপোর্ট টিমের কাছে পাঠানো বার্তা বা সমস্যার বিবরণ।"
+        "২. যে তথ্যগুলো আপনি সরাসরি প্রদান করেন",
+        "• <b>নিবন্ধিত অ্যাকাউন্ট (লেখক ও পাঠক)</b>: অ্যাকাউন্ট তৈরির সময় আপনার ইউজারনেম, প্রদর্শিত নাম, ইমেইল অ্যাড্রেস, পাসওয়ার্ড (শক্তিশালী এনক্রিপশনে সংরক্ষিত) এবং ঐচ্ছিক প্রোফাইল ছবি/বায়ো নেওয়া হয়।<br>" +
+        "• <b>অতিথি পাঠক (Guest Readers)</b>: কোনো অ্যাকাউন্ট তৈরি না করেও আপনি সম্পূর্ণ ফ্রিতে গল্প ও অডিওবুক উপভোগ করতে পারেন। বইয়ে মন্তব্য করার জন্য চাইলে স্থানীয় নিকনেম দিতে পারেন।<br>" +
+        "• <b>ব্যবহারকারী নির্মিত কন্টেন্ট (UGC)</b>: আপনার প্রকাশিত মৌলিক গল্প, পর্ব, বইয়ের কভার, অডিও ফাইল, মন্তব্য ও রিভিউ।<br>" +
+        "• <b>সাপোর্ট যোগাযোগ</b>: ইমেইল, হোয়াটসঅ্যাপ বা সাপোর্ট পোর্টালে পাঠানো মেসেজ।"
       ],
       [
-        "৩. স্বয়ংক্রিয়ভাবে সংগৃহীত তথ্য ও ডিভাইস শনাক্তকারী",
-        "• <b>এলোমেলো ডিভাইস আইডি (device_key)</b>: অ্যাপে প্রথমবার প্রবেশে একটি অনন্য র্যান্ডম আইডি তৈরি হয়। এর মাধ্যমে কোনো লগইন ছাড়াই আপনার পড়ার ইতিহাস, অধ্যায়ের অবস্থান, বুকমার্ক, প্রিয় তালিকা, অফলাইন ডাউনলোড ও অতিথি মন্তব্য ডিভাইসের সাথে সুরক্ষিতভাবে সিঙ্ক থাকে।<br>" +
-        "• <b>পড়ার কার্যকলাপ ও প্রেফারেন্স</b>: ফন্ট সাইজ, থিম পছন্দ (ডে, সেপিয়া, নাইট, ডার্ক মোড) এবং বই দেখার গণনা (View Counter)।<br>" +
-        "• <b>পুশ নোটিফিকেশন টোকেন</b>: আপনি অনুমতি দিলে নতুন পর্ব, গল্পের আপডেট, ফলোয়ার ও মন্তব্যের নোটিফিকেশন পাঠাতে Firebase Cloud Messaging (FCM) টোকেন সংরক্ষিত হয়। যেকোনো সময় সেটিংস থেকে এটি বন্ধ করা যায়।"
+        "৩. স্বয়ংক্রিয়ভাবে সংগৃহীত টেকনিক্যাল ডেটা ও আইডেন্টিফায়ার",
+        "• <b>ডিভাইস কী (device_key)</b>: প্রথমবার অ্যাপ ওপেন করার সময় একটি র‍্যান্ডম ইউনিক আইডি তৈরি হয়, যার মাধ্যমে লগইন ছাড়াই আপনার পড়ার অগ্রগতি (Reading Progress), প্রিয় তালিকা (Favorites) এবং বুকমার্ক নিরাপদ থাকে।<br>" +
+        "• <b>পড়ার সেটিংস ও থিম</b>: ফন্ট সাইজ, থিম (দিন, সেপিয়া, রাত, ডার্ক মোড) ও পড়ার শতাংশ।<br>" +
+        "• <b>পুশ নোটিফিকেশন টোকেন</b>: আপনার অনুমতি সাপেক্ষে (Android 13+ <code>POST_NOTIFICATIONS</code>), ফায়ারবেস পুশ নোটিফিকেশন টোকেন ব্যবহার করা হয় নতুন পর্বের নোটিফিকেশন পাঠানোর জন্য। ফোন সেটিংস থেকে যেকোনো সময় এটি বন্ধ করা যায়।"
       ],
       [
-        "৪. ক্র্যাশ ডায়াগনস্টিকস ও পারফরম্যান্স (Firebase Crashlytics)",
-        "অ্যাপের স্থায়িত্ব নিশ্চিত করতে ও অনাকাঙ্ক্ষিত বাগ দূর করতে লেখনী কাহিনিতে গুগলের অফিসিয়াল <b>Firebase Crashlytics</b> এসডিকে যুক্ত রয়েছে। অ্যাপ ক্র্যাশ করলে এটি স্বয়ংক্রিয়ভাবে ডিভাইসের মডেল, ওএস ভার্সন ও ক্র্যাশ স্ট্যাক-ট্রেস সংগ্রহ করে। এতে কোনো ব্যক্তিগত তথ্য বা গল্পের টেক্সট থাকে না এবং এটি কেবলমাত্র কারিগরি মানোন্নয়ন ও ত্রুটি সমাধানের জন্য ব্যবহৃত হয়।"
+        "৪. বিজ্ঞাপন নীতি, Start.io (StartApp) এবং গুগল অ্যাডভারটাইজিং আইডি (AD_ID)",
+        "<b>স্বচ্ছ বিজ্ঞাপন ব্যবস্থা:</b><br>" +
+        "পাঠক ও লেখকদের জন্য সেবাটি সম্পূর্ণ বিনামূল্যে চালু রাখতে এবং ক্লাউড সার্ভারের খরচ মেটাতে লেখনী কাহিনিতে অনুমোদিত অ্যাড নেটওয়ার্ক—বিশেষ করে <b>Start.io (StartApp)</b> এবং <b>Google Mobile Ads</b>-এর মাধ্যমে বিজ্ঞাপন দেখানো হয়।<br><br>" +
+        "<b>বিরক্তিহীন বিজ্ঞাপন অভিজ্ঞতা (User-Friendly):</b><br>" +
+        "• <b>অ্যাপ ওপেন / স্প্ল্যাশ বিজ্ঞাপন সম্পূর্ণ নিষিদ্ধ</b>: অ্যাপ ওপেন করার সময় কোনো বিজ্ঞাপন দেখানো হয় না।<br>" +
+        "• <b>রিওয়ার্ডেড ভিডিও বিজ্ঞাপন</b>: এটি সম্পূর্ণ ব্যবহারকারীর ইচ্ছাধীন। প্রিমিয়াম পর্ব আনলক করতে বা বই অফলাইনে ডাউনলোড করতে ব্যবহারকারী রিওয়ার্ড বিজ্ঞাপন দেখে টানা ২ ঘণ্টার জন্য পর্বটি নির্দ্বিধায় পড়তে পারেন।<br>" +
+        "• <b>ইন্টারস্টিশিয়াল বিজ্ঞাপন</b>: নির্দিষ্ট কিছু ট্রানজিশনে (যেমন রাইটার স্টুডিওতে নতুন গল্প শুরু করার সময়) নির্দিষ্ট বিরতি ও কুলডাউন মেনে প্রদর্শিত হয়।<br><br>" +
+        "<b>গুগল অ্যাডভারটাইজিং আইডি (AD_ID) পারমিশন:</b><br>" +
+        "গুগল প্লে স্টোরের পলিসি অনুযায়ী অ্যাপের ম্যানিফেস্টে <code>com.google.android.gms.permission.AD_ID</code> ঘোষণা করা হয়েছে। এটি বিজ্ঞাপনের জালিয়াতি রোধ, বোট প্রতিরোধ এবং ফ্রিকোয়েন্সি লিমিট করতে অ্যাড নেটওয়ার্ক কর্তৃক ব্যবহৃত হয়।<br><br>" +
+        "<b>বিজ্ঞাপন আইডি রিসেট বা ডিলিট করার নিয়ম:</b><br>" +
+        "আপনি যেকোনো সময় আপনার ফোন থেকে অ্যাডভারটাইজিং আইডি রিসেট বা সম্পূর্ণ মুছে দিতে পারেন:<br>" +
+        "<code>Settings &rarr; Google &rarr; Ads &rarr; Reset / Delete advertising ID</code>।<br>" +
+        "Start.io-এর গোপনীয়তা নীতিমালা দেখতে পারেন: <a href='https://www.start.io/policy/privacy-policy/' target='_blank' rel='noopener' style='color:var(--primary);font-weight:700;'>Start.io Privacy Policy</a>।"
       ],
       [
-        "৫. তথ্যের সঠিক ব্যবহার",
-        "সংগৃহীত তথ্য নিম্নলিখিত উদ্দেশ্যে ব্যবহৃত হয়:<br>" +
-        "• গল্প পড়া, লেখা প্রকাশ, অধ্যায় সম্পাদন ও লাইব্রেরি সিঙ্ক করা।<br>" +
-        "• নতুন পর্ব প্রকাশ, ফলোয়ার অ্যালার্ট ও মন্তব্যের উত্তর নোটিফিকেশন প্রদান করা।<br>" +
-        "• স্প্যাম, পুনরাবৃত্তিমূলক মন্তব্য ও বট আক্রমণ প্রতিরোধ করা।<br>" +
-        "• লেখক অ্যাকাউন্টের নিরাপত্তা নিশ্চিতকরণ ও পাসওয়ার্ড রিসেট ওটিপি পাঠানো।<br>" +
-        "• কন্টেন্ট ভায়োলেশন রিপোর্ট পর্যালোচনা ও অ্যাকাউন্ট মোছার আবেদন নিষ্পত্তি করা।"
+        "৫. অডিওবুক, ব্যাকগ্রাউন্ড প্লেব্যাক ও পারমিশনসমূহ",
+        "লেখনী কাহিনিতে রয়েছে বাংলা অডিওবুক ও টেক্সট-টু-স্পিচ (TTS) শোনার সুবিধা:<br>" +
+        "• <b>FOREGROUND_SERVICE ও MEDIA_PLAYBACK</b>: ফোনের স্ক্রিন অফ থাকা অবস্থায় বা অন্য অ্যাপ ব্যবহারের সময়ও অডিওবুক ব্যাকগ্রাউন্ডে নির্বিঘ্নে চালু রাখতে এবং লক-স্ক্রিনে প্লে/পজ কন্ট্রোল দেখানোর জন্য এই পারমিশন ব্যবহৃত হয়।<br>" +
+        "• <b>অফলাইন অডিও স্টোরেজ</b>: ডাউনলোড করা অডিও ফাইলগুলো ফোনের নিজস্ব অ্যাপ ফোল্ডারে (<code>/lekhoni_downloads/audio/</code>) সুরক্ষিত থাকে এবং যেকোনো সময় মুছে ফেলা যায়।"
       ],
       [
-        "৬. বিজ্ঞাপন, গুগল অ্যাডমব (Google AdMob) ও প্রযুক্তিগত সেবাসমূহ",
-        "<b>বিজ্ঞাপন নীতি ও গুগল অ্যাডমব সংযুক্তি:</b><br>" +
-        "ক্লাউড সার্ভারের পরিচালন খরচ মেটানো এবং পাঠকদের জন্য সম্পূর্ণ বিনামূল্যে মানসম্মত গল্প পাঠ ও সাহিত্য চর্চার পরিবেশ বজায় রাখতে লেখনী কাহিনিতে <b>Google AdMob</b>-এর মাধ্যমে বিজ্ঞাপন (যেমন: ইন্টারস্টিশিয়াল ও রিওয়ার্ডেড ভিডিও বিজ্ঞাপন) প্রদর্শিত হতে পারে।<br><br>" +
-        "<b>গুগল অ্যাডমব কর্তৃক তথ্য সংগ্রহ ও ব্যবহার:</b><br>" +
-        "প্রাসঙ্গিক বিজ্ঞাপন প্রদর্শন, ভুয়া ক্লিক ও বিজ্ঞাপন প্রতারণা প্রতিরোধ এবং বিজ্ঞাপনের পারফরম্যান্স পরিমাপের জন্য Google Mobile Ads SDK ডিভাইসের কিছু সাধারণ কারিগরি তথ্য ও আইডেন্টিফায়ার স্বয়ংক্রিয়ভাবে সংগ্রহ করতে পারে, যার মধ্যে অন্তর্ভুক্ত:<br>" +
-        "• <b>অ্যান্ড্রয়েড বিজ্ঞাপন আইডি (Advertising ID / GAID)</b>: গুগলের রিসেটযোগ্য বিজ্ঞাপনী আইডেন্টিফায়ার।<br>" +
-        "• <b>ডিভাইস ও নেটওয়ার্ক তথ্য</b>: অপারেটিং সিস্টেম ভার্সন, ডিভাইসের মডেল, মোবাইল নেটওয়ার্ক এবং আইপি অ্যাড্রেস (বিজ্ঞাপন জালিয়াতি রোধ ও আনুমানিক এলাকার জন্য)।<br>" +
-        "• <b>পার্সোনালাইজড বিজ্ঞাপন নিয়ন্ত্রণ</b>: আপনি যেকোনো সময় আপনার ডিভাইসের <i>Settings > Google > Ads</i> এ গিয়ে পার্সোনালাইজড বিজ্ঞাপন অপ্ট-আউট কিংবা Advertising ID পরিবর্তন/মুছে ফেলতে পারেন। গুগল কীভাবে বিজ্ঞাপনী ডেটা পরিচালনা করে তা জানতে <a href='https://policies.google.com/technologies/ads' target='_blank' rel='noopener' style='color:var(--primary);text-decoration:underline;'>গুগলের বিজ্ঞাপন ও প্রাইভেসি পলিসি</a> দেখতে পারেন।<br><br>" +
-        "<b>ডেটা বিক্রি নয়:</b> আমরা কোনো অবস্থাতেই আপনার নাম, ইমেইল, ব্যক্তিগত তথ্য কিংবা পড়ার ইতিহাস কোনো তৃতীয় পক্ষ বা ডেটা ব্রোকারের কাছে বিক্রি বা ভাড়া দিই না।<br><br>" +
-        "<b>বিশ্বস্ত ক্লাউড অবকাঠামো:</b><br>" +
-        "• <b>Google Mobile Ads (AdMob)</b>: নিরাপদ ও প্রাসঙ্গিক বিজ্ঞাপন নেটওয়ার্ক।<br>" +
-        "• <b>Google Firebase</b>: Firebase Core, Firebase Crashlytics (ক্র্যাশ ডায়াগনস্টিকস) এবং Firebase Cloud Messaging (পুশ নোটিফিকেশন)।<br>" +
-        "• <b>Google Sign-In</b>: গুগল অ্যাকাউন্টের মাধ্যমে নিরাপদ ওয়ান-ট্যাপ লগইন।<br>" +
-        "• <b>Cloudflare</b>: হাইস্পিড এপিআই রাউটিং (Workers), Cloudflare D1 ডেটাবেজ এবং এনক্রিপ্টেড মিডিয়া স্টোরেজ (R2)।<br>" +
-        "• <b>Turso Database</b>: সুরক্ষিত ও উচ্চগতির libSQL ক্লাউড ডেটাবেজ।"
+        "৬. অফলাইন ডাউনলোড ও স্থানীয় স্টোরেজ",
+        "ইন্টারনেট সংযোগ ছাড়াও বই পড়ার জন্য লেখনী কাহিনিতে রয়েছে অফলাইন ডাউনলোড সুবিধা:<br>" +
+        "• ব্যবহারকারী চাইলে সম্পূর্ণ বই কিংবা যেকোনো একটি নির্দিষ্ট পর্ব অফলাইনে ডাউনলোড করতে পারেন।<br>" +
+        "• ডাউনলোড করা ডেটা শুধুমাত্র আপনার ফোনের নিজস্ব অ্যাপ স্যান্ডবক্সে সংরক্ষিত থাকে, কোনোভাবেই বাইরে পাঠানো হয় না।<br>" +
+        "• আপনি যেকোনো সময় <i>লাইব্রেরি &rarr; ডাউনলোড</i> অথবা <i>সেটিংস &rarr; ক্লিয়ার ক্যাশ</i> থেকে ডাউনলোড করা বই মুছে ফেলতে পারেন।"
       ],
       [
-        "৭. পাসওয়ার্ড নিরাপত্তা ও শক্তিশালী এনক্রিপশন",
-        "ব্যবহারকারীর পাসওয়ার্ড কখনোই প্লেইন টেক্সটে রাখা হয় না। আমাদের সার্ভারে <b>PBKDF2-HMAC-SHA256 (১,০০,০০০ বার)</b> ক্রিপ্টোগ্রাফিক অ্যালগরিদম ও ইউনিক সল্ট দিয়ে হ্যাশ করে সম্পূর্ণ সুরক্ষিত রাখা হয়। ইমেইল ভেরিফিকেশন ও রিসেট কোড ১০ মিনিট পর স্বয়ংক্রিয়ভাবে অকার্যকর হয়ে যায়। ডিভাইসে সংরক্ষিত লগইন সেশন হার্ডওয়্যার-সমর্থিত এনক্রিপশনে (flutter_secure_storage) সংরক্ষিত থাকে।"
+        "৭. ক্র্যাশ অ্যানালিটিক্স ও সিস্টেম স্ট্যাবিলিটি (Firebase Crashlytics)",
+        "অ্যাপ যেন হ্যাং বা ক্র্যাশ না করে তা নিশ্চিত করতে গুগল ফায়ারবেস ক্র্যাশলিটিক্স ব্যবহার করা হয়। অ্যাপে কোনো সমস্যা দেখা দিলে অজ্ঞাত ডিভাইস মডেল ও ত্রুটির লগ রিপোর্ট হিসেবে জমা হয়। এর মধ্যে কোনো ব্যক্তিগত বা পড়ার ডেটা থাকে না।"
       ],
       [
-        "৮. লেখার পূর্ণ স্বত্বাধিকার ও রচনার মালিকানা",
-        "লেখনী কাহিনিতে প্রকাশিত যেকোনো গল্প, উপন্যাস, কবিতা বা বইয়ের শতভাগ মেধা স্বত্বাধিকার ও কপিরাইট লেখকের নিজের। আপনি কেবল আমাদের প্ল্যাটফর্মে পাঠকদের কাছে তা উপস্থাপনের অনুমতি দেন। অন্যের লেখা চুরি, কপিরাইট লঙ্ঘন, অশ্লীল বা বিদ্বেষমূলক কন্টেন্ট প্রকাশ করা সম্পূর্ণ নিষিদ্ধ। রিপোর্ট হওয়া যেকেনো নিয়মভঙ্গকারী রচনা অপসারণের অধিকার লেখনী কাহিনি সংরক্ষণ করে।"
+        "৮. ব্যবহারকারী নির্মিত কন্টেন্ট (UGC) ও নিরাপত্তা নীতিমালা",
+        "গুগল প্লে স্টোরের ইউজার জেনারেটেড কন্টেন্ট (UGC) পলিসি কঠোরভাবে অনুসৃত হয়:<br>" +
+        "• <b>কঠোর নিষেধাজ্ঞা</b>: অন্যের লেখা চুরি (Plagiarism), অশ্লীলতা, হিংসাত্মক উসকানি, ধর্মীয় অবমাননা ও কপিরাইট লঙ্ঘন সম্পূর্ণ নিষিদ্ধ।<br>" +
+        "• <b>এক ক্লিকে রিপোর্ট সুবিধা</b>: যেকোনো গল্প বা মন্তব্যের পাশে রিপোর্ট বাটন রয়েছে, যার মাধ্যমে পাঠকেরা আপত্তিকর কন্টেন্ট ফ্ল্যাগ করতে পারেন।<br>" +
+        "• <b>২৪-৪৮ ঘণ্টার মধ্যে মডারেশন</b>: রিপোর্টকৃত কন্টেন্ট ২৪ থেকে ৪৮ ঘণ্টার মধ্যে রিভিউ করে অবিলম্বে ডিলিট করা হয় এবং দোষী লেখককে স্থায়ীভাবে বহিষ্কার করা হয়।"
       ],
       [
-        "৯. অফলাইন ডাউনলোড ও লোকাল স্টোরেজ",
-        "ইন্টারনেট ছাড়া পড়ার জন্য ডাউনলোড করা বই শুধুমাত্র আপনার ডিভাইসের নিজস্ব মেমোরিতে থাকে এবং কখনোই আমাদের সার্ভারে আপলোড হয় না। ডাউনলোড তালিকা থেকে কোনো বই মুছে দিলে বা অ্যাপ রিসেট করলে তা ডিভাইস থেকে স্থায়ীভাবে মুছে যায়।"
+        "৯. পাসওয়ার্ড নিরাপত্তা ও ক্লাউড প্রযুক্তি",
+        "• <b>উচ্চমানের এনক্রিপশন</b>: ব্যবহারকারীদের পাসওয়ার্ড ডাটাবেজে কখনো সাধারণ টেক্সট হিসেবে থাকে না। এটি <b>PBKDF2-HMAC-SHA256 (১,০০,০০০ রাউন্ড)</b> দিয়ে এনক্রিপ্ট করা থাকে।<br>" +
+        "• <b>ক্লাউড সার্ভার</b>: আমাদের এপিআই ও ডেটাবেজ <b>Cloudflare Workers</b>, <b>Cloudflare D1 SQL</b> এবং <b>Cloudflare R2</b>-এর সুরক্ষিত সার্ভারে পরিচালিত।"
       ],
       [
-        "১০. ডিভাইসের পারমিশনসমূহের বিশদ বিবরণ",
-        "• <b>INTERNET ও ACCESS_NETWORK_STATE</b>: গল্প লোড, কভার ছবি ডাউনলোড ও লাইব্রেরি সিঙ্ক করার জন্য আবশ্যক।<br>" +
-        "• <b>POST_NOTIFICATIONS (Android 13+)</b>: নতুন পর্ব ও মন্তব্যের নোটিফিকেশন পেতে অনুরোধ করা হয়, যা সম্পূর্ণ ঐচ্ছিক।<br>" +
-        "• <b>VIBRATE</b>: বিভিন্ন অ্যাকশনে মৃদু হ্যাপটিক ফিডব্যাকের জন্য ব্যবহৃত হয়।<br>" +
-        "• <b>Text-to-Speech (TTS) ও অডিওবুক</b>: গল্প শোনার জন্য ডিভাইসের টিটিএস ও অডিও প্লেয়ার ইঞ্জিন ব্যবহৃত হয়।<br>• <b>FOREGROUND_SERVICE ও MEDIA_PLAYBACK</b>: ফোন লক থাকলে কিংবা অন্য অ্যাপ ব্যবহারের সময়ও ব্যাকগ্রাউন্ডে নিরবচ্ছিন্ন অডিওবুক বাজাতে এবং নোটিফিকেশন বার থেকে প্লে/পজ নিয়ন্ত্রণ করতে এই পারমিশন ব্যবহৃত হয়।"
+        "১০. অ্যাকাউন্ট ও ডেটা সম্পূর্ণ মুছে ফেলার অধিকার (Google Play Compliant)",
+        "গুগল প্লে পলিসি অনুযায়ী আপনার ডেটার ওপর আপনার সম্পূর্ণ নিয়ন্ত্রণ রয়েছে:<br>" +
+        "• <b>অ্যাপের ভেতর থেকে ডিলিট</b>: রাইটার স্টুডিও &rarr; সেটিংস &rarr; অ্যাকাউন্ট মুছুন অপশনে গিয়ে ইমেইল ওটিপি দিয়ে এক নিমিষেই আপনার সকল গল্প ও অ্যাকাউন্ট পার্মানেন্টলি ডিলিট করতে পারেন।<br>" +
+        "• <b>ওয়েব পোর্টাল (লগইন ছাড়া)</b>: যেকোনো সময় <a href='/delete.html' style='color:var(--primary);font-weight:700;'>https://lekhoni-terms.pages.dev/delete.html</a> পেজে গিয়ে ফর্ম পূরণ করে রিকোয়েস্ট পাঠাতে পারেন।<br>" +
+        "• <b>সরাসরি ইমেইল</b>: আমাদের ইমেইল <code>contact@xyteee.com</code>-এ জানালে ৪৮ ঘণ্টার মধ্যে আপনার সমস্ত ডেটা সার্ভার থেকে স্থায়ীভাবে ডিলিট করে দেওয়া হবে।"
       ],
       [
-        "১১. অ্যাকাউন্ট ও সমস্ত তথ্য মুছে ফেলার সহজ উপায় (Google Play Compliant)",
-        "ব্যবহারকারীর নিজের তথ্য সম্পূর্ণ মুছে ফেলার পূর্ণ অধিকার রয়েছে:<br>" +
-        "• <b>অ্যাপ থেকে লেখক অ্যাকাউন্ট মোছা</b>: নিবন্ধিত লেখকগণ অ্যাপের রাইটার স্টুডিও &rarr; সেটিংস &rarr; 'Delete Account'-এ গিয়ে ইমেইলে প্রাপ্ত ওটিপি নিশ্চিত করে তাৎক্ষণিকভাবে অ্যাকাউন্ট ও সকল প্রকাশিত গল্প, অধ্যায়, নোটিফিকেশন স্থায়ীভাবে মুছে ফেলতে পারেন।<br>" +
-        "• <b>পাঠক ডাটা রিসেট</b>: পাঠকরা সেটিংস থেকে 'Reset Reader Data' চেপে ডিভাইসের সকল পড়ার ইতিহাস ও আইডি সাথে সাথে মুছে ফেলতে পারেন।<br>" +
-        "• <b>ওয়েবসাইট ডিলিশন পোর্টাল</b>: লগইন ছাড়াই যেকোনো সময় আমাদের ওয়েবসাইট ফর্ম থেকে অ্যাকাউন্ট মোছার অনুরোধ করা যাবে: <a href='/delete.html' style='color:#7B1E2B;font-weight:700;'>https://lekhoni-terms.pages.dev/delete.html</a><br>" +
-        "• <b>সরাসরি ইমেইল</b>: আমাদের ইমেইল <code>contact@xyteee.com</code>-এ জানালে ৪৮ ঘণ্টার মধ্যে সার্ভার থেকে আপনার সকল ডেটা স্থায়ীভাবে ডিলিট করে দেওয়া হবে।"
+        "১১. শিশুদের গোপনীয়তা (Children's Privacy)",
+        "লেখনী কাহিনি ১৩ বছর ও তদূর্ধ্ব সাধারণ পাঠকদের জন্য তৈরি (লেখক হিসেবে গল্প প্রকাশের ক্ষেত্রে ১৫ বছর বা তদূর্ধ্ব)। আমরা ১৩ বছরের কম বয়সী শিশুদের কোনো ব্যক্তিগত তথ্য জেনেবুঝে সংগ্রহ করি না। কোনো অভিভাবক মনে করলে যে তার সন্তান তথ্য প্রদান করেছে, আমাদের জানালে তা অবিলম্বে মুছে দেওয়া হবে।"
       ],
       [
-        "১২. শিশুদের গোপনীয়তা সুরক্ষা (Children's Privacy)",
-        "লেখনী কাহিনি ১৩ বছর ও তদূর্ধ্ব সাধারণ পাঠকদের জন্য তৈরি (লেখক হিসেবে প্রকাশনার ক্ষেত্রে ১৫ বছর বা তদূর্ধ্ব)। আমরা ১৩ বছরের কম বয়সী শিশুদের ব্যক্তিগত তথ্য জেনেবুঝে সংগ্রহ করি না। কোনো অভিভাবক মনে করলে যে তার অপ্রাপ্তবয়স্ক সন্তান তথ্য প্রদান করেছে, আমাদের সাথে যোগাযোগ করলে আমরা অনতিবিলম্বে তা মুছে দেব।"
+        "১২. ব্যবহৃত থার্ড-পার্টি টেকনিক্যাল পার্টনারসমূহ",
+        "• <b>Start.io (StartApp)</b>: মোবাইল বিজ্ঞাপন ও ফ্রড প্রতিরোধ নেটওয়ার্ক (<a href='https://www.start.io/policy/privacy-policy/' target='_blank' rel='noopener'>নীতিমালা</a>)<br>" +
+        "• <b>Google LLC (AdMob, Firebase, Google Sign-In)</b>: বিজ্ঞাপন, ক্র্যাশ রিপোর্ট, পুশ নোটিফিকেশন (<a href='https://policies.google.com/privacy' target='_blank' rel='noopener'>নীতিমালা</a>)<br>" +
+        "• <b>Cloudflare, Inc.</b>: এপিআই রাউটিং, ডি১ ডাটাবেজ ও মিডিয়া হোস্টিং (<a href='https://www.cloudflare.com/privacypolicy/' target='_blank' rel='noopener'>নীতিমালা</a>)"
       ],
       [
-        "১৩. সার্ভার ও ডাটা নিরাপত্তা ব্যবস্থা",
-        "অ্যাপ ও সার্ভারের মধ্যকার সমস্ত যোগাযোগ অত্যাধুনিক TLS 1.3 / HTTPS এনক্রিপশনের মাধ্যমে পরিচালিত হয়। আমাদের ডেটাবেজ ও এপিআই এন্ডপয়েন্টসমূহ ফায়ারওয়াল ও ক্লাউডফ্লেয়ারের স্বয়ংক্রিয় ডিডস (DDoS) সুরক্ষার মাধ্যমে পরিচালিত।"
+        "১৩. নীতিমালার পরিবর্তন",
+        "অ্যাপের উন্নয়ন বা গুগল প্লে স্টোরের নিয়মের সাথে সামঞ্জস্য রেখে সময়ে সময়ে এই নীতি আপডেট হতে পারে। বড় কোনো পরিবর্তন আসলে অ্যাপের মাধ্যমে নোটিফিকেশন দিয়ে জানিয়ে দেওয়া হবে।"
       ],
       [
-        "১৪. নীতির পরিবর্তন ও আপডেট",
-        "অ্যাপের নতুন ফিচার সংযোজন বা গুগল প্লে স্টোরের নিয়মের সাথে সামঞ্জস্য রেখে সময়ে সময়ে এই নীতি আপডেট হতে পারে। বড় কোনো পরিবর্তন আসলে অ্যাপের মাধ্যমে জানিয়ে দেওয়া হবে এবং উপরে আপডেটের তারিখ পরিবর্তিত হবে।"
-      ],
-      [
-        "১৫. ডেভেলপারের সাথে সরাসরি যোগাযোগ",
+        "১৪. ডেভেলপারের সাথে সরাসরি যোগাযোগ",
         "গোপনীয়তা নীতি সম্পর্কিত যেকোনো জিজ্ঞাসা বা ডেটা সংক্রান্ত প্রয়োজনে সরাসরি ডেভেলপারের সাথে যোগাযোগ করতে পারেন:<br>" +
         "• <b>অ্যাপ নির্মাতা</b>: কাওসার হোসেন (Lekhoni Kahini)<br>" +
         "• <b>অফিসিয়াল ইমেইল</b>: <a href='mailto:contact@xyteee.com'>contact@xyteee.com</a> | <a href='mailto:lekhoni-kahini@xyteee.com'>lekhoni-kahini@xyteee.com</a><br>" +
@@ -406,20 +801,35 @@ function setLang(l) {
   document.getElementById('t').textContent = d.t;
   document.getElementById('u').textContent = d.u;
   document.getElementById('i').innerHTML = d.i;
-  document.getElementById('l-del').textContent = d.del;
-  document.getElementById('l-home').textContent = d.home;
+  document.getElementById('sum-title').innerHTML = `<span>🛡️</span> ${d.sumTitle}`;
+  document.getElementById('act-del-title').textContent = d.actDelTitle;
+  document.getElementById('act-del-desc').textContent = d.actDelDesc;
+  document.getElementById('act-terms-title').textContent = d.actTermsTitle;
+  document.getElementById('act-terms-desc').textContent = d.actTermsDesc;
   document.getElementById('btn-en').classList.toggle('active', l === 'en');
   document.getElementById('btn-bn').classList.toggle('active', l === 'bn');
   
-  document.getElementById('body').innerHTML = d.s.map((s, idx) => `
-    <div class="section">
-      <h2><span class="badge">${idx + 1}</span> ${s[0].replace(/^[০-৯0-9]+\.\s*/, '')}</h2>
-      <p>${s[1]}</p>
+  // Render Summary Grid
+  document.getElementById('sum-grid').innerHTML = d.sumGrid.map(item => `
+    <div class="summary-item">
+      <b>${item.t}</b>
+      ${item.d}
     </div>
+  `).join('');
+
+  // Render Policy Sections
+  document.getElementById('body').innerHTML = d.s.map((s, idx) => `
+    <article class="section" id="section-${idx + 1}">
+      <div class="section-header">
+        <span class="section-num">${idx + 1}</span>
+        <h2 class="section-title">${s[0].replace(/^[০-৯0-9]+\.\s*/, '')}</h2>
+      </div>
+      <div class="section-body">${s[1]}</div>
+    </article>
   `).join('');
 }
 
-// Initialize with English as default for Google Play review compliance
+// Default to English on initial load for Google Play review audit compliance
 setLang('en');
 </script>
 </body>
